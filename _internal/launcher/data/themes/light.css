@@ -5,7 +5,7 @@ QMainWindow {
     background: rgba(0, 0, 0, 0);
 }
 #version_launcher {
-    background: rgba(0, 0, 0, 0); 
+    background: rgba(0, 0, 0, 0);
     color: #005FFF;
 }
 #creeper {
@@ -95,7 +95,7 @@ QMainWindow {
     padding-left: 20px;
 }
 #use_in_minecraft_text {
-    background: rgba(0,0,0,0.0); 
+    background: rgba(0,0,0,0.0);
     color: rgba(0,0,0,0.3);
 }
 #login_in_launcher {
@@ -111,7 +111,7 @@ QMainWindow {
     color: #000000;
 }
 #rule_login2 {
-    background: rgba(1, 1, 0, 0); 
+    background: rgba(1, 1, 0, 0);
     color: rgba(0,0,0,0.5);
 }
 #rules_nickname_page2 {
@@ -139,7 +139,7 @@ QMainWindow {
 }
 
 #panel_base_account {
-    background: #ffffff; 
+    background: #ffffff;
     border-radius: 15px
 }
 
@@ -174,7 +174,8 @@ QMainWindow {
 }
 
 #but_nav {
-    background: rgba(1, 1, 0, 0);
+    background: transparent;
+    border: none;
 }
 
 QComboBox#select_version {
@@ -292,4 +293,247 @@ QComboBox#select_version QListView QScrollBar::sub-page:vertical {
 
 #cross {
     border: none;
+}
+
+#package_text_count {
+    color: #828282;
+    background: rgba(0,0,0,0);
+}
+
+#button_add_package {
+    border-radius: 4px;
+    background: #005FFF;
+    color: white;
+}
+#button_add_package:hover {
+    background: #0054E4
+}
+
+#card_pack {
+    background: #F4F3F3;
+    border-radius: 10px;
+    border: none;
+}
+
+#card_pack:hover {
+    background: #EAE9E9;
+}
+
+#but_del_card {
+    background: rgba(0,0,0,0);
+    border: 1px solid rgba(201,0,0,0.6);
+    border-radius: 4px;
+    color: #C90000;
+}
+
+#but_del_card:hover {
+    background: rgba(201,0,0,0.1);
+}
+
+#lb_1_card {
+    background: transparent; border: none; color: #000000;
+}
+
+#lb_2_card {
+    background: transparent; border: none; color: #828282;
+}
+
+#dialog_panel_pack {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+}
+
+#black_or_white {
+    color: #000000;
+    background: transparent;
+}
+
+#dt2 {
+    color: #828282;
+    background: transparent;
+}
+
+#dialog_btn_close {
+    background: #F4F3F3;
+    border-radius: 4px;
+    border: none;
+}
+
+#dialog_btn_close:hover {
+    background: #EAE9E9;
+}
+
+#dialog_qld1 {
+    background: #F4F3F3;
+    color: #000000;
+    border: 1px solid #E4E4E4;
+    border-radius: 6px;
+    padding-left: 16px;
+}
+
+#dialogBox1 {
+    background: #F4F3F3;
+    border-radius: 6px;
+    border: none;
+}
+#dialogBox1 QRadioButton {
+    border: none;
+    border-radius: 0px;
+    background: transparent;
+    color: #828282;
+}
+#dialogBox1 QRadioButton:checked {
+    border-radius: 4px;
+    background: #005FFF;
+    color: #FFFFFF;
+}
+#dialogBox1 QRadioButton:hover {
+    background: #EAEAEA;
+    border-radius: 4px;
+}
+#dialogBox1 QRadioButton:checked:hover {
+    background: #0052E0;
+}
+
+#dialog_v1cp {
+    background: #F4F3F3;
+    border: 1px solid #E4E4E4;
+    border-radius: 6px;
+    color: #000000;
+    padding-left: 16px;
+}
+
+QComboBox#dialog_v1cp QListView {
+    border: none;
+    background: #ffffff;
+    outline: none;
+    color: #000000;
+}
+
+QComboBox#dialog_v1cp QListView::item {
+    background: transparent;
+    padding: 0.4px 20px;
+    border-bottom: 1px solid rgba(74, 74, 74, 0.1);
+    min-height: 30px;
+    color: #000000;
+}
+
+QComboBox#dialog_v1cp QListView::item:hover {
+    background-color: #F4F3F3;
+    color: #000000;
+}
+
+QComboBox#dialog_v1cp QListView QScrollBar:vertical {
+    border: none;
+    background: transparent;
+    width: 8px;
+    margin: 0px;
+}
+
+QComboBox#dialog_v1cp QListView QScrollBar::handle:vertical {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    min-height: 30px;
+}
+
+QComboBox#dialog_v1cp QListView QScrollBar::handle:vertical:hover {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+QComboBox#dialog_v1cp QListView QScrollBar::add-line:vertical,
+QComboBox#dialog_v1cp QListView QScrollBar::sub-line:vertical {
+    border: none;
+    background: none;
+    height: 0px;
+}
+
+QComboBox#dialog_v1cp QListView QScrollBar::add-page:vertical,
+QComboBox#dialog_v1cp QListView QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+QComboBox#dialog_v1cp QListView QScrollBar:horizontal {
+    height: 0px;
+    background: none;
+    border: none;
+}
+
+#dialog_v1cp::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 30px;
+    border: none;
+}
+#dialog_v1cp::down-arrow {
+    padding-right: 20px;
+    image: url('launcher/data/static/login/light/arrow.svg');
+    width: 24px;
+    height: 24px;
+    border: none;
+}
+
+#dialog_btn_create_pack {
+    color: white;
+    background: #005FFF;
+    border: none;
+    border-radius: 4px;
+}
+
+#dialog_btn_create_pack:hover {
+    background: #0052E0;
+}
+
+#dialog_btn_create_pack:disabled {
+    background: #B7B7B7;
+}
+
+#dialog_btn_cancel_pack {
+    border: 1px solid #D4D4D4;
+    border-radius: 4px;
+    background: #FFFFFF;
+    color: #828282;
+}
+
+#dialog_btn_cancel_pack:hover {
+    background: #F2F2F2;
+}
+
+#dialog_btn_create_pack:disabled {
+    background: #B7B7B7;
+    color: #FFFFFF;
+}
+
+#btn_set_mods_back {
+    color: #828282;
+    background: transparent;
+    border: none;
+}
+
+#btn_set_mods_back:hover {
+    color: #787878;
+}
+
+#header_button {
+    border: none;
+    background: #005FFF;
+    color: #FFFFFF;
+    border-radius: 4px;
+}
+
+#header_button:hover {
+    background: #0052E0;
+}
+#header_button:disabled {
+    color: #FFFFFF;
+    background: #B7B7B7;
+}
+
+#header_sub_label_pack {
+    color: #828282;
+    background: transparent;
+}
+
+#list_item-pack_r {
+    background: #F4F3F3;
+    border-radius: 8px;
 }
